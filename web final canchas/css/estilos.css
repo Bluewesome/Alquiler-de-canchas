@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css?family=Oswald:400,700');
+
+  footer {
+  	background:#16a085;
+  	color:#fff;
+  	padding: 25px;
+  }
+
+  .almagro {
+  	background:#D0ECE7;
+  	padding: 2rem;
+  }
+
+  .casa {
+  	background:#FDEBD0;
+  	padding: 2rem;
+  }
+
+  .obras {
+  	background:#f2f2f2;
+  	padding: 2rem;
+  }
+
+   .coloralmagro, .coloralmagro a, .coloralmagro a:hover {
+        color: #088A4B;
+        text-decoration: none;
+       
+    }
+    .colorcasa, .colorcasa a, .colorcasa a:hover {
+        color: #FFBF00;
+        text-decoration: none;
+       
+    }
+    .colorobras, .colorobras a, .colorobras:hover {
+        color: #000000;
+        text-decoration: none;
+       
+    }
+
+     .bg-grey {
+        background-color: #f6f6f6;
+    }
+
+     .navbar-right li a {
+        color: #16a085;
+     }
+
+    .navbar-right li a:hover, .navbar-right li.active a {
+        color: #ffffff !important;
+        background-color: #16a085 !important;
+    }
+    .nav-pills li a {
+    	background-color: #ffffff;
+
+    }
+    ul li a, ul li a:hover {
+      color: #f6f6f6;
+    }
+
+    .listado li {
+    list-style-type: none;
+  }
+
+  .jumbotron {
+    margin-top: 2em;
+  }
